@@ -1,0 +1,4 @@
+.venv
+.venv39
+**/__pycache__/
+.idea
